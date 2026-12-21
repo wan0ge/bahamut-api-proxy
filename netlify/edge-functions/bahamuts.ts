@@ -22,8 +22,8 @@ const PROXY_CONFIG = {
     targetHost: "https://next.bgm.tv",
     headerStrategy: 0, 
   },
-  "/ua-probe": {
-    name: "UA 透传测试",
+  "/dandan": {
+    name: "danmaku-anywhere 弹弹play服务端",
     targetHost: "https://api.danmaku.weeblify.app",
     headerStrategy: 0, 
   },
