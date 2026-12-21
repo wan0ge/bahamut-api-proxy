@@ -22,6 +22,11 @@ const PROXY_CONFIG = {
     targetHost: "https://next.bgm.tv",
     headerStrategy: 0, 
   },
+  "/ua-probe": {
+    name: "UA 透传测试",
+    targetHost: "https://httpbin.org",
+    headerStrategy: 0, 
+  },
   // 后续新增路径，在此处添加即可
 };
 
